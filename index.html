@@ -19,6 +19,7 @@
     <meta property="og:image" content="https://sunny53.github.io/images/video_thumbnail.png" />
     <meta property="og:url" content="https://sunny53.github.io/" />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
     <noscript
       ><link rel="stylesheet" href="assets/css/noscript.css"
     /></noscript>
@@ -53,7 +54,7 @@
           <div class="logo"><span class="icon fa-gem"></span></div>
           <h2>Sunny Patel</h2>
           <p>Aspiring data engineer building pipelines, SQL models, and dashboards</p>
-          <a href="images\SunnyPatel_DAresume.pdf" target="_blank" class="special"
+          <a href="images/SunnyPatel_DAresume.pdf" target="_blank" class="special"
             >Click for Resume</a
           >
         </div>
@@ -77,7 +78,7 @@
                 I'm looking for entry-level data engineering and analytics engineering roles where I can build and maintain reliable data workflows.
               </p>
               <p>
-                <strong>Tech stack:</strong> Python (Pandas, SQLAlchemy), SQL, dbt, Snowflake, PostgreSQL, Streamlit, Git, GitHub Actions, Excel
+                <strong>Tech stack:</strong> Python (Pandas, SQLAlchemy), SQL, dbt, Snowflake, PostgreSQL, Power BI (DAX), Streamlit, Git, GitHub Actions, Excel
               </p>
             </div>
           </div>
@@ -116,25 +117,37 @@
               </article>
 
               <article>
-                <a href="https://nfl-stats-pipeline.streamlit.app/" target="_blank" class="image"
-                  ><img src="images/nflStats_sc.png" alt="NFL Stats Pipeline dashboard screenshot"
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" class="image"
+                  ><img src="images/nfl_powerbi_scatter.png" alt="NFL Stats Pipeline Power BI report: efficiency vs. consistency scatter"
                 /></a>
                 <h3 class="major">NFL Stats Pipeline</h3>
-                <p>An ETL pipeline and Streamlit dashboard for NFL QB and WR performance, 2015-2025. Joins weekly stats to real snap counts through an ID crosswalk, loads a star-schema PostgreSQL database (Supabase), and serves 12 SQL leaderboard views. Custom metrics include snap efficiency and a consistency score based on week-to-week variation. Includes unit tests and CI.</p>
+                <p>An end-to-end pipeline and two front ends for NFL QB and WR performance, 2015-2025. Joins weekly stats to real snap counts through an ID crosswalk, loads a star-schema PostgreSQL database (Supabase), and serves a 5-page Power BI report built on DAX measures plus a Streamlit app with 12 SQL leaderboard views. Custom metrics include snap efficiency and a consistency score based on week-to-week variation; efficiency and consistency are moderately correlated (r = 0.34 for QBs, 0.50 for WRs). Includes unit tests and CI.</p>
+                <p><em>(the Streamlit app may take about 30 seconds to wake)</em></p>
                 <ul class="actions">
                   <li>
-                    <a href="https://nfl-stats-pipeline.streamlit.app/" target="_blank" class="button">Live dashboard</a>
+                    <a href="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" class="button">Power BI report</a>
                   </li>
                   <li>
-                    <a href="https://github.com/Sunny53/nfl-stats-pipeline" target="_blank" class="button">Code</a>
+                    <a href="https://nfl-stats-pipeline.streamlit.app/" target="_blank" rel="noopener noreferrer" class="button">Streamlit app</a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/Sunny53/nfl-stats-pipeline" target="_blank" rel="noopener noreferrer" class="button">Code</a>
                   </li>
                 </ul>
-                <p><em>(may take about 30 seconds to wake)</em></p>
               </article>
             </section>
 
             <details>
-              <summary><strong>Earlier web projects</strong></summary>
+              <summary><strong>Preview the NFL Power BI report</strong></summary>
+              <div class="report-embed">
+                <iframe title="NFL QB and WR efficiency and consistency Power BI report"
+                  src="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" loading="lazy" allowfullscreen></iframe>
+              </div>
+              <p class="report-fallback">The interactive report works best on a desktop screen. <a class="button" href="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" target="_blank" rel="noopener noreferrer">Open the report</a></p>
+            </details>
+
+            <details>
+              <summary><strong>Earlier projects</strong></summary>
               <section class="features">
                 <article>
                   <a
@@ -281,7 +294,7 @@
               <a href="mailto:sunnykp5397@gmail.com">Email</a>
             </li>
             <li class="icon solid fa-file">
-              <a href="images\SunnyPatel_DAresume.pdf" target="_blank">Resume</a>
+              <a href="images/SunnyPatel_DAresume.pdf" target="_blank">Resume</a>
             </li>
           </ul>
         </div>

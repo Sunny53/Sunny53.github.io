@@ -1,0 +1,81 @@
+/* Loaded after main.css. Overrides for project cards and the report preview. */
+
+/* 1. Chrome renders <details> content inside a ::details-content box that is
+      content-box. The template uses "box-sizing: inherit", so everything inside
+      <details> inherited content-box: cards grew by their padding (472px vs 416px)
+      and no longer fit two per row. Restore border-box inside <details>. */
+details *,
+details *:before,
+details *:after {
+  box-sizing: border-box;
+}
+
+/* 2. Same image shape on every card. */
+.features article .image img {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* 3. Equal-height cards with the buttons pinned to the bottom of each card. */
+.features article {
+  display: flex;
+  flex-direction: column;
+}
+.features article > ul.actions {
+  margin-top: auto;
+}
+
+/* 4. Let buttons wrap instead of overflowing the card (ul.actions is a
+      non-wrapping flex row in main.css), and make them a little more compact. */
+.features article ul.actions {
+  flex-wrap: wrap;
+  row-gap: 0.75em;
+}
+.features article ul.actions .button {
+  padding-left: 1.25em;
+  padding-right: 1.25em;
+}
+
+/* 5. Responsive Power BI preview. */
+.report-embed {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 58%;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 1.5em;
+}
+.report-embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.report-fallback {
+  display: none;
+}
+@media screen and (max-width: 736px) {
+  .report-embed {
+    display: none;
+  }
+  .report-fallback {
+    display: block;
+  }
+}
+
+/* 6. Below 641px two columns make cards ~190px wide, too narrow for the text
+      and buttons. main.css only switches to one column at 480px, so do it earlier. */
+@media screen and (max-width: 640px) {
+  .features {
+    display: block;
+  }
+  .features article {
+    width: 100%;
+    margin: 0 0 2em 0 !important;
+  }
+}
