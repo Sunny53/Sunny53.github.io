@@ -32,6 +32,7 @@
           <ul class="links">
             <li><a href="#projects">Projects</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#research">Research</a></li>
             <li><a href="#skills">Skills and Education</a></li>
             <li><a href="#about">About me</a></li>
             <li><a href="#footer">Contact</a></li>
@@ -46,8 +47,9 @@
           <h1>Sunny Patel</h1>
           <p class="hero-role">Data and Analytics Engineering</p>
           <p>SQL and Python pipelines, dbt models, and dashboards</p>
+          <p class="hero-location">Savannah, GA</p>
           <ul class="actions hero-actions">
-            <li><a href="#projects" class="special">See my projects</a></li>
+            <li><a href="#projects" class="button special primary">See my projects</a></li>
             <li><a href="images/SunnyPatel_DAresume.pdf" target="_blank" class="button">Download resume (PDF)</a></li>
           </ul>
         </div>
@@ -60,28 +62,31 @@
             <p>
               <a href="https://github.com/Sunny53" target="_blank" rel="noopener noreferrer">View all code on GitHub</a>
             </p>
-            <section class="features">
+            <section class="features project-features">
               <article>
                 <a href="https://github.com/Sunny53/Olist-Weather-Delay-Analysis" target="_blank" rel="noopener noreferrer" class="image">
                   <img src="images/video_thumbnail.png" alt="Olist Weather-Delay Analysis project thumbnail" />
                 </a>
                 <h3 class="major">Olist Weather-Delay Analysis</h3>
                 <p>Do storms make deliveries late? A dbt + Snowflake pipeline joining orders to historical weather.</p>
-                <p class="project-result"><strong>Visible result:</strong> Joined 99,441 orders to 10M+ weather records. The delay finding is being revised: the exposure window depended on actual delivery date.</p>
-                <p class="project-tools"><strong>Tools:</strong> dbt, Snowflake, Python, SQL</p>
+                <p class="project-result">Joined 99,441 orders to 10M+ weather records. The delay analysis is being revised to correct the weather window.</p>
+                <p class="project-learned"><strong>What I learned:</strong> Check how a time window is defined, because it can depend on the outcome being measured.</p>
+                <div class="project-tools-block">
+                  <p class="project-tools"><strong>Tools:</strong> dbt, Snowflake, Python, SQL</p>
+                </div>
                 <ul class="actions">
                   <li>
-                    <a href="https://www.youtube.com/watch?v=No_hNBfRKsI" target="_blank" rel="noopener noreferrer" class="button" aria-label="Watch the Olist Weather-Delay Analysis walkthrough video">Walkthrough video</a>
+                    <a href="https://www.youtube.com/watch?v=No_hNBfRKsI" target="_blank" rel="noopener noreferrer" class="button icon solid fa-video" aria-label="Watch the Olist Weather-Delay Analysis video walkthrough — Video">Video</a>
                   </li>
                   <li>
-                    <a href="https://github.com/Sunny53/Olist-Weather-Delay-Analysis/blob/main/notebooks/analysis.ipynb" target="_blank" rel="noopener noreferrer" class="button" aria-label="Open the Olist Weather-Delay Analysis notebook">Notebook</a>
+                    <a href="https://github.com/Sunny53/Olist-Weather-Delay-Analysis/blob/main/notebooks/analysis.ipynb" target="_blank" rel="noopener noreferrer" class="button icon solid fa-book" aria-label="Open the Olist Weather-Delay Analysis Notebook">Notebook</a>
                   </li>
                   <li>
-                    <a href="https://github.com/Sunny53/Olist-Weather-Delay-Analysis" target="_blank" rel="noopener noreferrer" class="button" aria-label="View code for the Olist Weather-Delay Analysis project">Code</a>
+                    <a href="https://github.com/Sunny53/Olist-Weather-Delay-Analysis" target="_blank" rel="noopener noreferrer" class="button icon solid fa-code" aria-label="View code for the Olist Weather-Delay Analysis project — Code">Code</a>
                   </li>
                 </ul>
                 <details class="method-details">
-                  <summary>Method and conclusions</summary>
+                  <summary>Method and limitations</summary>
                   <ul>
                     <li>Built a dbt Core staging-to-mart pipeline on Snowflake, with Python ingestion for Olist CSVs and Open-Meteo historical weather.</li>
                     <li>Joined one row per order to origin and destination weather across each order's exposure window and mapped zip prefixes to nearby weather grid cells.</li>
@@ -98,22 +103,25 @@
                 </a>
                 <h3 class="major">NFL Stats Pipeline</h3>
                 <p>Which quarterbacks and receivers are both efficient and consistent? Python ETL into PostgreSQL, with Power BI and Streamlit front ends.</p>
-                <p class="project-result"><strong>Visible result:</strong> League QB yards per snap slid from about 3.96 (2018) to 3.62 (2025).</p>
-                <p class="project-tools"><strong>Tools:</strong> Python, PostgreSQL (Supabase), Power BI, Streamlit, GitHub Actions</p>
-                <p><em>(the Streamlit app may take about 30 seconds to wake)</em></p>
+                <p class="project-result">League QB yards per snap slid from about 3.96 (2018) to 3.62 (2025).</p>
+                <p class="project-learned"><strong>What I learned:</strong> Matching players across sources took an ID crosswalk, and dropping missing snap data was safer than estimating it.</p>
+                <div class="project-tools-block">
+                  <p class="project-tools"><strong>Tools:</strong> Python, PostgreSQL (Supabase), Power BI, Streamlit, GitHub Actions</p>
+                  <p class="streamlit-note"><em>(the Streamlit app may take about 30 seconds to wake)</em></p>
+                </div>
                 <ul class="actions">
                   <li>
-                    <a href="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" class="button" aria-label="Open the NFL Stats Pipeline Power BI report">Power BI report</a>
+                    <a href="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" target="_blank" rel="noopener noreferrer" class="button icon solid fa-chart-bar" aria-label="Open the NFL Stats Pipeline Power BI report — Power BI">Power BI</a>
                   </li>
                   <li>
-                    <a href="https://nfl-stats-pipeline.streamlit.app/" target="_blank" rel="noopener noreferrer" class="button" aria-label="Open the NFL Stats Pipeline Streamlit app">Streamlit app</a>
+                    <a href="https://nfl-stats-pipeline.streamlit.app/" target="_blank" rel="noopener noreferrer" class="button icon solid fa-stream" aria-label="Open the NFL Stats Pipeline Streamlit app — Streamlit">Streamlit</a>
                   </li>
                   <li>
-                    <a href="https://github.com/Sunny53/nfl-stats-pipeline" target="_blank" rel="noopener noreferrer" class="button" aria-label="View code for the NFL Stats Pipeline project">Code</a>
+                    <a href="https://github.com/Sunny53/nfl-stats-pipeline" target="_blank" rel="noopener noreferrer" class="button icon solid fa-code" aria-label="View code for the NFL Stats Pipeline project — Code">Code</a>
                   </li>
                 </ul>
                 <details class="method-details">
-                  <summary>Method and conclusions</summary>
+                  <summary>Method and limitations</summary>
                   <ul>
                     <li>Extracted weekly player stats, offensive snap counts, and a player-ID crosswalk with Python.</li>
                     <li>Joined the datasets and calculated seasonal snap efficiency and week-to-week consistency before loading a star-schema PostgreSQL database.</li>
@@ -130,7 +138,7 @@
                 <iframe title="NFL QB and WR efficiency and consistency Power BI report"
                   src="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" loading="lazy" allowfullscreen></iframe>
               </div>
-              <p class="report-fallback">The interactive report works best on a desktop screen. <a class="button" href="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" target="_blank" rel="noopener noreferrer">Open the report</a></p>
+              <p class="report-fallback">The interactive report works best on a desktop screen.<br /><a class="button" href="https://app.powerbi.com/view?r=eyJrIjoiNzhiZDEyNmItNmViNy00MmZiLWE2MzUtMDljNTg5ZDgzOTUzIiwidCI6IjQ3YjVmODA0LWRjNGQtNGFjYi05NTQ2LTgyMjM3ZTJkNGViOCIsImMiOjZ9" target="_blank" rel="noopener noreferrer">Open the report</a></p>
             </details>
 
             <details>
@@ -152,24 +160,51 @@
           </div>
         </section>
 
-        <section id="experience" class="wrapper spotlight style2">
+        <section id="experience" class="wrapper alt style2">
           <div class="inner">
             <h2 class="major">Experience</h2>
             <div class="experience-list">
               <article>
                 <h3>IT &amp; Operations Support</h3>
-                <p><strong>Vaishno Inc. (family convenience store)</strong> · 2015-Present</p>
-                <p>Moved paper-based daily reporting into Excel, cutting processing time by about 70%.</p>
+                <p><strong>Vaishno Inc.</strong> · 2015-Present</p>
+                <ul>
+                  <li>Moved paper-based daily reporting into Excel, cutting processing time by about 70%</li>
+                  <li>Built a lottery tracker to audit ticket sequences and daily and weekly sales</li>
+                  <li>Set up the SKUPOS pricing and loyalty system; troubleshoot POS and network issues</li>
+                </ul>
               </article>
               <article>
                 <h3>IT Intern</h3>
                 <p><strong>MCI (Signify Health)</strong> · 2024-2025</p>
-                <p>Analyzed call center metrics and tracked recurring CRM and scheduling issues.</p>
+                <ul>
+                  <li>Analyzed call duration, conversion rates, and script compliance in ObserveAI</li>
+                  <li>Tracked recurring CRM and scheduling system issues for IT support</li>
+                </ul>
               </article>
               <article>
-                <h3>Inventory Technician</h3>
+                <h3>Packager, promoted to Inventory Technician</h3>
                 <p><strong>Fulfillment.com</strong> · 2015-2019</p>
-                <p>Helped migrate inventory tracking from Excel to Deposco on a 3-person team.</p>
+                <ul>
+                  <li>Helped migrate inventory tracking from Excel to Deposco on a 3-person team, reconciling records against physical counts</li>
+                  <li>Trained 3+ new employees on Deposco and Zebra scanners</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="research" class="wrapper alt style1">
+          <div class="inner">
+            <h2 class="major">Research</h2>
+            <div class="experience-list">
+              <article>
+                <h3>EEG Emotion Recognition</h3>
+                <p><strong>Georgia Southern University</strong> · 2023-2024</p>
+                <ul>
+                  <li>Designed an experiment covering 8 emotional states using the valence-arousal model</li>
+                  <li>With a 3-person team, collected 32-channel EEG data from about 25 participants (about 50 sessions)</li>
+                  <li>Completed a detailed alpha/beta band analysis for 2 participants as an initial check</li>
+                </ul>
               </article>
             </div>
           </div>
@@ -208,8 +243,9 @@
           <div class="inner">
             <div class="content">
               <h2 class="major">About me</h2>
-              <p>I got into data through my family's convenience store, where daily reporting was done on paper. I moved it into Excel, and I've been drawn to fixing that kind of problem since.</p>
-              <p>Now I work further up the stack: SQL and Python pipelines, dbt models, and dashboards in Power BI. I studied IT with a data analysis concentration at Georgia Southern (2025), and I'm looking for an entry-level role in data analytics or data engineering.</p>
+              <p>I got into data through my family's convenience store, where I moved paper-based daily reporting into Excel. Warehouse work had me reconciling stock against a new system, and at a call center I analyzed performance metrics. Each showed me that decisions are only as good as the records behind them.</p>
+              <p>I learn best by building. In college, EEG research meant getting clean signal from a 32-channel headset before there was anything to analyze. Since then, I've built pipelines around delivery delays and NFL player performance.</p>
+              <p>I studied IT with a data analysis concentration at Georgia Southern (2025), and I'm looking for an entry-level role in data analytics or data engineering.</p>
             </div>
           </div>
         </section>
@@ -220,10 +256,11 @@
           <h2 class="major">Contact</h2>
           <p>If you wish to get in touch, you can reach me here:</p>
           <ul class="contact">
-            <li class="icon brands fa-github"><a href="https://github.com/Sunny53" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-            <li class="icon solid fa-envelope"><a href="mailto:sunnykp5397@gmail.com">Email</a></li>
+            <li class="icon brands fa-github"><a href="https://github.com/Sunny53" target="_blank" rel="noopener noreferrer">github.com/Sunny53</a></li>
+            <li class="icon solid fa-envelope"><a href="mailto:sunnykp5397@gmail.com">sunnykp5397@gmail.com</a></li>
             <li class="icon solid fa-file"><a href="images/SunnyPatel_DAresume.pdf" target="_blank">Resume</a></li>
           </ul>
+          <button type="button" id="copy-email" class="button" aria-label="Copy email address sunnykp5397@gmail.com">Copy email</button>
         </div>
       </section>
     </div>
@@ -234,5 +271,58 @@
     <script src="assets/js/breakpoints.min.js"></script>
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
+    <script>
+      (function () {
+        var methodDetails = document.querySelectorAll("#projects details.method-details");
+        var sideBySide = window.matchMedia("(min-width: 641px)");
+        var syncing = false;
+
+        methodDetails.forEach(function (details) {
+          details.addEventListener("toggle", function () {
+            if (syncing || !sideBySide.matches) return;
+            syncing = true;
+            methodDetails.forEach(function (other) {
+              other.open = details.open;
+            });
+            syncing = false;
+          });
+        });
+
+        var copyEmail = document.getElementById("copy-email");
+        if (copyEmail) {
+          copyEmail.addEventListener("click", function () {
+            var email = "sunnykp5397@gmail.com";
+
+            function confirmCopied() {
+              copyEmail.textContent = "Copied";
+              window.setTimeout(function () {
+                copyEmail.textContent = "Copy email";
+              }, 2000);
+            }
+
+            if (navigator.clipboard && window.isSecureContext) {
+              navigator.clipboard.writeText(email).then(confirmCopied).catch(function () {
+                window.prompt("Copy this email address:", email);
+              });
+            } else {
+              var input = document.createElement("textarea");
+              input.value = email;
+              input.setAttribute("readonly", "");
+              input.style.position = "fixed";
+              input.style.opacity = "0";
+              document.body.appendChild(input);
+              input.select();
+              try {
+                document.execCommand("copy");
+                confirmCopied();
+              } catch (error) {
+                window.prompt("Copy this email address:", email);
+              }
+              document.body.removeChild(input);
+            }
+          });
+        }
+      }());
+    </script>
   </body>
 </html>
