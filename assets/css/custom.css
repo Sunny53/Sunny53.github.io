@@ -210,6 +210,10 @@ details *:after {
   display: none;
 }
 
+#about {
+  margin-bottom: 0 !important;
+}
+
 #footer {
   margin-top: 0 !important;
   padding-top: 0;
@@ -272,6 +276,12 @@ details *:after {
   margin-top: 1em;
 }
 
+@media screen and (min-width: 737px) {
+  #copy-email {
+    width: fit-content;
+  }
+}
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -329,6 +339,16 @@ details *:after {
     padding-left: 0.35em;
     padding-right: 0.35em;
     font-size: 0.62em;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .features article > ul.actions {
+    flex-direction: row;
+  }
+
+  .features article > ul.actions .button.icon:before {
+    display: none;
   }
 }
 
